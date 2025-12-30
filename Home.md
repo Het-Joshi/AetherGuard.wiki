@@ -16,7 +16,7 @@ This project serves as a Proof of Concept (PoC) for the "Software is the Key" st
 |**Security**|Hardware Root of Trust (TPM)|VirtualTPM (Software)|**Simulation:** Models the _logic_ of Remote Attestation without physical hardware.|
 
 ## The text I have compiled and will refer
-[Space Datacenters_ Networks, Systems & Security Study Guide.pdf](https://github.com/user-attachments/files/24377456/Space.Datacenters_.Networks.Systems.Security.Study.Guide.pdf) <br>
-[spaceDataCenters_material2.pdf](https://github.com/user-attachments/files/24377462/spaceDataCenters.pdf)
+[Space Datacenters: A Comprehensive Study Guide (v2.0)](https://github.com/user-attachments/files/24377456/Space.Datacenters_.Networks.Systems.Security.Study.Guide.pdf) <br>
+[Orbital Compute Infrastructure: A Technical and Strategic Analysis](https://github.com/user-attachments/files/24377462/spaceDataCenters.pdf)
 
 
