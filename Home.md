@@ -14,3 +14,9 @@ This project serves as a Proof of Concept (PoC) for the "Software is the Key" st
 |**Network**|Delay Tolerant Networking (DTN/BPv7)|gRPC (TCP/IP)|**Caveat:** TCP fails in space due to high RTT5. Aether uses TCP for simplicity but simulates mesh hops.|
 |**Resilience**|Rad-Hard Hardware + Software Scrubbing|Software ECC + Watchdog|**Accurate:** Implements the "Software Scrubbing" strategy found in modern COTS deployments6.|
 |**Security**|Hardware Root of Trust (TPM)|VirtualTPM (Software)|**Simulation:** Models the _logic_ of Remote Attestation without physical hardware.|
+
+## The text I have compiled and will refer
+[Space Datacenters_ Networks, Systems & Security Study Guide.pdf](https://github.com/user-attachments/files/24377456/Space.Datacenters_.Networks.Systems.Security.Study.Guide.pdf) <br>
+[spaceDataCenters_material2.pdf](https://github.com/user-attachments/files/24377462/spaceDataCenters.pdf)
+
+
